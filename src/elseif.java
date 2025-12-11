@@ -3,18 +3,18 @@ public class elseif {
     public static void main(String[] args) {
         Scanner sc=new Scanner(System.in);
 //            [marks - if & elseif]
-//        System.out.println("enter marks the 0 to 100");
-//        int m= sc.nextInt();
-//        if(m>=90){
-//            System.out.println("A grade");
-//        }else if(m>=80){
-//            System.out.println("B grade");
-//        }else if(m>=70){
-//            System.out.println("c grade");
-//        }else if(m>=60) {
-//            System.out.println("D grade");
-//        }else  {
-//            System.out.println("FAIL");
+        System.out.println("enter marks the 0 to 100");
+        int m= sc.nextInt();
+        if(m>=90){
+            System.out.println("A grade");
+        }else if(m>=80){
+            System.out.println("B grade");
+        }else if(m>=70){
+            System.out.println("c grade");
+        }else if(m>=60) {
+            System.out.println("D grade");
+        }else  {
+            System.out.println("FAIL");
 //        }
 //        enter marks the 0 to 100
 //        49
@@ -48,4 +48,5 @@ public class elseif {
 //                -12
 //        number is negative
     }
+}
 }
